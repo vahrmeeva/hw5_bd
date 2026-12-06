@@ -1,0 +1,27 @@
+object: "Синтетический клиент (пример): строка = один объект кластеризации"
+id_column: id
+features: [f0, f1, f2, f3, f4, f5, f6, f7]   # смысл: условные числовые показатели клиента (синтетика)
+generator:
+  seed: 42
+  n_rows: 1000000
+  n_features: 8
+  n_true_clusters: 6        # смесь гауссиан с разными весами
+  center_box: [-10, 10]
+  cluster_std: 1.5
+  outlier_fraction: 0.001   # грубые выбросы, чтобы было что обрабатывать
+  outlier_scale: 25.0
+  license: "Синтетические данные, алгоритм описан в src/prepare_data.py (make_blobs-подобная смесь гауссиан), лицензия не требуется"
+preprocessing:
+  non_finite: drop          # NaN и ±inf удаляются
+  outliers: clip_quantiles  # обрезка по квантилям рабочей части
+  clip_quantiles: [0.001, 0.999]
+  scaling: standard         # mean/std считаются только по рабочей части
+  work_fraction: 0.8
+control_set_size: 10000
+num_partitions: 8
+paths:
+  full: data/features.parquet
+  control: tests/data/control_10k.csv
+  profile: results/data_profile.json
+  scaler: results/scaler.json
+  checksum: results/control_checksum.txt

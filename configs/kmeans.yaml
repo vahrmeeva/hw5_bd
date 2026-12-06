@@ -1,0 +1,16 @@
+kmeans:
+  k: 8
+  seed: 42
+  tol: 1.0e-4
+  max_iter: 50
+  init: kmeans++        # random | kmeans++
+  num_partitions: 8
+  empty_policy: keep    # keep | farthest
+  wcss_rel_tol: 1.0e-9
+spark:
+  cores: 8
+  driver_memory: 3g
+paths:
+  centers: results/centers.json
+  history: results/history.csv
+  predictions: data/predictions.parquet
