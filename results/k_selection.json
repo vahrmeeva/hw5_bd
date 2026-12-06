@@ -1,0 +1,22 @@
+{
+  "k_elbow": 6,
+  "candidates": [
+    6,
+    7
+  ],
+  "silhouette": {
+    "2": 0.3962162011888028,
+    "3": 0.47330483202920554,
+    "4": 0.5660555308521232,
+    "5": 0.6390201608457377,
+    "6": 0.6763022764774419,
+    "7": 0.5406924751235122,
+    "8": 0.43802300218024787,
+    "10": 0.29884763329464953,
+    "12": 0.14446329297831664
+  },
+  "chosen_k": 6,
+  "rule": "elbow on best-of-seeds WCSS; candidates = elbow k and k+1; max silhouette; if |diff|<0.02 take smaller k",
+  "silhouette_sample_size": 4000,
+  "silhouette_sample_rule": "id % 250 == 0"
+}

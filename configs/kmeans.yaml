@@ -1,8 +1,8 @@
 kmeans:
-  k: 8
+  k: 6
   seed: 42
   tol: 1.0e-4
-  max_iter: 50
+  max_iter: 100
   init: kmeans++        # random | kmeans++
   num_partitions: 8
   empty_policy: keep    # keep | farthest
