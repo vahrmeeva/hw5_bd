@@ -21,7 +21,7 @@ sha256sum -c results/control_checksum.txt      # контрольная сумм
 
 ## Тесты (одна команда)
 ```bash
-python -m pytest -q          # 17 тестов, ~1 минута
+python -m pytest -q          # 20 тестов, ~1 минута
 ```
 
 ## Полный запуск
