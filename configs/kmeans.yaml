@@ -1,6 +1,6 @@
 kmeans:
   k: 6
-  seed: 42
+  seed: 0
   tol: 1.0e-4
   max_iter: 100
   init: kmeans++        # random | kmeans++
